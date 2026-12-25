@@ -30,7 +30,7 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap">
 
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <!-- Local SEO & Geo Targeting -->
   <meta name="geo.region" content="IN-HR">
   <meta name="geo.placename" content="Rohtak">
@@ -72,6 +72,9 @@
   ]
 }
   </script>
+  <!-- Visitor count (Vercel Web Analytics, no cookies) -->
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
@@ -158,14 +161,17 @@
           <form class="contact__form" id="contact-form" novalidate>
             <h3 class="contact__form-title">Request an Appointment</h3>
             <div class="form-group">
-              <input type="text" name="name" id="form-name" placeholder="Your Name" class="form-input">
+              <label for="form-name" class="form-label">Your name</label>
+              <input type="text" name="name" autocomplete="name" id="form-name" placeholder="Your Name" class="form-input">
               <div class="form-error" id="error-name"></div>
             </div>
             <div class="form-group">
-              <input type="tel" name="phone" id="form-phone" placeholder="Phone Number" class="form-input">
+              <label for="form-phone" class="form-label">Phone number</label>
+              <input type="tel" name="phone" autocomplete="tel" id="form-phone" placeholder="Phone Number" class="form-input">
               <div class="form-error" id="error-phone"></div>
             </div>
             <div class="form-group">
+              <label for="form-service" class="form-label">What do you need help with?</label>
               <select name="service" id="form-service" class="form-input form-select">
                 <option value="" disabled selected>What do you need help with?</option>
                 <option value="general">General Checkup / Cleaning</option>
@@ -182,9 +188,10 @@
               <div class="form-error" id="error-service"></div>
             </div>
             <div class="form-group">
+              <label for="form-time" class="form-label">Preferred time (optional)</label>
               <input type="text" name="time" id="form-time" placeholder="Preferred Time (e.g., Morning, 3 PM)" class="form-input">
             </div>
-            <button type="submit" id="form-submit-btn" class="btn btn--primary btn--full">Send My Request</button>
+            <button type="submit" id="form-submit-btn" class="btn btn--primary btn--full">Continue on WhatsApp</button>
           </form>
         </div>
       </div>
@@ -211,14 +218,7 @@
         </div>
         <div class="footer__services-list">
           <h4 class="footer__heading">Services</h4>
-          <ul>
-            <li>General Dentistry</li>
-            <li>Dental Implants</li>
-            <li>Root Canal Therapy</li>
-            <li>Smile Design</li>
-            <li>Oral Surgery</li>
-            <li>Emergency Care</li>
-          </ul>
+          <ul><li><a href="/services/general-dentistry">General Dentistry</a></li><li><a href="/services/dental-implants">Dental Implants</a></li><li><a href="/services/root-canal-therapy">Root Canal Therapy</a></li><li><a href="/services/smile-design">Smile Design</a></li><li><a href="/services/oral-maxillofacial-surgery">Oral Surgery</a></li><li><a href="/services/emergency-dental-care">Emergency Care</a></li><li><a href="/services/orthodontics">Orthodontics</a></li><li><a href="/services/cosmetic-dentistry">Cosmetic Dentistry</a></li><li><a href="/services/pediatric-dentistry">Pediatric Dentistry</a></li></ul>
         </div>
         <div class="footer__contact">
           <h4 class="footer__heading">Reach Us</h4>
@@ -256,6 +256,6 @@
   </a>
 
   <script src="main.js"></script>
-  <script src="contact.js" defer></script>
+  <script src="contact.js?v=2" defer></script>
 </body>
 </html>

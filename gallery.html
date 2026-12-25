@@ -30,7 +30,7 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap">
 
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <!-- Local SEO & Geo Targeting -->
   <meta name="geo.region" content="IN-HR">
   <meta name="geo.placename" content="Rohtak">
@@ -72,6 +72,9 @@
   ]
 }
   </script>
+  <!-- Visitor count (Vercel Web Analytics, no cookies) -->
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
@@ -129,32 +132,32 @@
 
       <div class="gallery__grid">
         <div class="gallery__item">
-          <img src="images/real-surgeons-group.jpg" alt="Dr. Vikramjeet performing oral surgery in clinic" loading="lazy" class="gallery__img" data-lightbox>
+          <img width="1024" height="768" src="images/real-surgeons-group.jpg" alt="Surgical team in the operation theatre" loading="lazy" class="gallery__img" data-lightbox>
         </div>
         <div class="gallery__item">
-          <img src="images/real-dr-vikram-desk.jpg" alt="Active dental clinic with patients at Oriiface Rohtak" loading="lazy" class="gallery__img" data-lightbox>
+          <img width="768" height="783" src="images/real-dr-vikram-desk.jpg" alt="Dr. Vikramjeet at the clinic desk" loading="lazy" class="gallery__img" data-lightbox>
         </div>
         <div class="gallery__item">
-          <img src="images/real-surgeons-operating.jpg" alt="Patients waiting in the modern Oriiface dental clinic" loading="lazy" class="gallery__img" data-lightbox>
+          <img width="1024" height="768" src="images/real-surgeons-operating.jpg" alt="Surgeons during an operation" loading="lazy" class="gallery__img" data-lightbox>
         </div>
         <div class="gallery__item">
-          <img src="images/newGallery/recieptions.jpeg" alt="Wide view of the busy Oriiface dental clinic in Rohtak" loading="lazy" class="gallery__img" data-lightbox>
+          <img width="1280" height="960" src="images/newGallery/recieptions.jpeg" alt="Dental chairs and consultation desk at Oriiface Dental Care, Rohtak" loading="lazy" class="gallery__img" data-lightbox>
         </div>
         <div class="gallery__item">
-          <img src="images/real-surgery-closeup.jpg" alt="Dr. Vikramjeet BDS MDS Oral Surgeon at Oriiface Dental Care Rohtak" loading="lazy" class="gallery__img" data-lightbox>
+          <img width="768" height="1024" src="images/real-surgery-closeup.jpg" alt="Oral surgery in progress" loading="lazy" class="gallery__img" data-lightbox>
         </div>
         <div class="gallery__item">
-          <img src="images/gallery-rct-1.jpg" alt="Dr. Vikramjeet performing oral surgery at hospital in Rohtak" loading="lazy" class="gallery__img" data-lightbox>
+          <img width="768" height="1024" src="images/gallery-rct-1.jpg" alt="Dental treatment seen close up" loading="lazy" class="gallery__img" data-lightbox>
         </div>
         <div class="gallery__item">
-          <img src="images/gallery-clinic-signboard.jpg" alt="Advanced dental equipment at Oriiface Dental Care Rohtak" loading="lazy" class="gallery__img" data-lightbox>
+          <img width="1024" height="800" src="images/gallery-clinic-signboard.jpg" alt="Signboard of Oriiface Dental Care at Delhi Bypass Chowk, Rohtak" loading="lazy" class="gallery__img" data-lightbox>
         </div>
         <div class="gallery__item">
-          <img src="images/gallery-pediatric-treatment.jpg" alt="Dr. Vikramjeet BDS MDS Oral Surgeon at Oriiface Dental Care Rohtak" loading="lazy" class="gallery__img" data-lightbox>
+          <img width="472" height="1024" src="images/gallery-pediatric-treatment.jpg" alt="Dental treatment of a child at the clinic" loading="lazy" class="gallery__img" data-lightbox>
         </div>
 
         <div class="gallery__item">
-          <img src="images/newGallery/Interiors.jpeg" alt="Pediatric dental treatment for child at Oriiface Dental Care Rohtak" loading="lazy" class="gallery__img" data-lightbox>
+          <img width="1280" height="960" src="images/newGallery/Interiors.jpeg" alt="Treatment area with dental chairs at Oriiface Dental Care, Rohtak" loading="lazy" class="gallery__img" data-lightbox>
         </div>
       </div>
 
@@ -164,11 +167,11 @@
         <div class="gallery__ba-showcase">
           <div class="gallery__ba-item">
             <span class="ba-label ba-label--before">Before</span>
-            <img src="images/cleaning-before.jpg" alt="Before scaling" loading="lazy" data-lightbox>
+            <img width="768" height="1024" src="images/cleaning-before.jpg" alt="Before scaling" loading="lazy" data-lightbox>
           </div>
           <div class="gallery__ba-item">
             <span class="ba-label ba-label--after">After (Result)</span>
-            <img src="images/cleaning-after.jpg" alt="After scaling" loading="lazy" data-lightbox>
+            <img width="768" height="1024" src="images/cleaning-after.jpg" alt="After scaling" loading="lazy" data-lightbox>
           </div>
         </div>
       </div>
@@ -201,14 +204,7 @@
         </div>
         <div class="footer__services-list">
           <h4 class="footer__heading">Services</h4>
-          <ul>
-            <li>General Dentistry</li>
-            <li>Dental Implants</li>
-            <li>Root Canal Therapy</li>
-            <li>Smile Design</li>
-            <li>Oral Surgery</li>
-            <li>Emergency Care</li>
-          </ul>
+          <ul><li><a href="/services/general-dentistry">General Dentistry</a></li><li><a href="/services/dental-implants">Dental Implants</a></li><li><a href="/services/root-canal-therapy">Root Canal Therapy</a></li><li><a href="/services/smile-design">Smile Design</a></li><li><a href="/services/oral-maxillofacial-surgery">Oral Surgery</a></li><li><a href="/services/emergency-dental-care">Emergency Care</a></li><li><a href="/services/orthodontics">Orthodontics</a></li><li><a href="/services/cosmetic-dentistry">Cosmetic Dentistry</a></li><li><a href="/services/pediatric-dentistry">Pediatric Dentistry</a></li></ul>
         </div>
         <div class="footer__contact">
           <h4 class="footer__heading">Reach Us</h4>
