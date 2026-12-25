@@ -9,7 +9,6 @@
       var nameInput = document.getElementById('form-name');
       var phoneInput = document.getElementById('form-phone');
       var serviceInput = document.getElementById('form-service');
-      var submitBtn = document.getElementById('form-submit-btn');
 
       var nameErr = document.getElementById('error-name');
       var phoneErr = document.getElementById('error-phone');
@@ -46,11 +45,6 @@
 
       if (hasError) return;
 
-      // Show sending state
-      submitBtn.textContent = 'Sending...';
-      submitBtn.style.opacity = '0.7';
-      submitBtn.style.pointerEvents = 'none';
-
       // Build WhatsApp message
       var timeElem = document.getElementById('form-time');
       var time = timeElem ? timeElem.value.trim() : '';
@@ -62,14 +56,12 @@
         message += 'Preferred Time: ' + time + '\n';
       }
 
-      // UX Delay for request feeling
-      setTimeout(function() {
-        var whatsappUrl = 'https://wa.me/919540670276?text=' + encodeURIComponent(message);
-        window.open(whatsappUrl, '_blank');
+      // The request reaches the clinic only when the patient presses send in WhatsApp, so the page says that.
+      var whatsappUrl = 'https://wa.me/919540670276?text=' + encodeURIComponent(message);
+      window.open(whatsappUrl, '_blank', 'noopener');
 
-        var formEl = document.getElementById('contact-form');
-        formEl.innerHTML = '<div style="text-align:center;padding:2rem 0"><h3 style="font-family:var(--font-heading);margin-bottom:0.5rem;color:var(--color-primary)">Request Sent</h3><p style="color:var(--color-text-light)">We will get back to you shortly. You can also reach us at 095406 70276 or 7206263981.</p></div>';
-      }, 600);
+      contactForm.innerHTML = '<div role="status" style="text-align:center;padding:2rem 0"><h3 style="font-family:var(--font-heading);margin-bottom:0.5rem;color:var(--color-primary)">One more step</h3><p style="color:var(--color-text-light);margin-bottom:1.5rem">WhatsApp opens with your details filled in. Press send there, and the clinic will receive your request.</p><a class="btn btn--primary" id="form-whatsapp" target="_blank" rel="noopener">Open WhatsApp</a><p style="color:var(--color-text-light);margin-top:1.5rem">No WhatsApp? Call <a href="tel:+919540670276">095406 70276</a>.</p></div>';
+      document.getElementById('form-whatsapp').href = whatsappUrl;
     });
   }
 })();

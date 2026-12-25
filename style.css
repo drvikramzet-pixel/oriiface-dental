@@ -1724,3 +1724,6 @@ input, select, textarea {
   color: var(--color-text);
   line-height: 1.6;
 }
+
+.footer__services-list a:hover { color: var(--color-white); }
+.form-label { display: block; margin-bottom: 0.35rem; font-size: var(--fs-small); font-weight: 600; }
