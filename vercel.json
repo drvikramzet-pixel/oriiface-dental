@@ -3,6 +3,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "oriiface-dental.vercel.app"
+        }
+      ],
+      "destination": "https://www.oriifacedental.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {

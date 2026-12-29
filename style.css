@@ -1727,3 +1727,5 @@ input, select, textarea {
 
 .footer__services-list a:hover { color: var(--color-white); }
 .form-label { display: block; margin-bottom: 0.35rem; font-size: var(--fs-small); font-weight: 600; }
+
+.inner-service-content p a { color: var(--color-primary); text-decoration: underline; text-underline-offset: 2px; }
