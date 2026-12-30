@@ -1740,3 +1740,21 @@ input, select, textarea {
 .inner-service-content .faq { margin-bottom: var(--space-xl); }
 .inner-service-content .faq h3 { font-family: var(--font-body); font-size: 1.1rem; }
 .faq .faq__note { font-size: var(--fs-small); }
+
+/* Blog */
+.article { max-width: 720px; margin: 0 auto; }
+.article h1, .blog-list h1 { font-family: var(--font-heading); font-size: var(--fs-h1); font-weight: 600; line-height: 1.25; color: var(--color-text); margin-bottom: var(--space-sm); }
+.article__meta { font-size: var(--fs-small); color: var(--color-text-light); margin-bottom: var(--space-lg); }
+.article h2 { font-family: var(--font-heading); font-size: var(--fs-h3); font-weight: 600; line-height: 1.35; color: var(--color-primary); margin: var(--space-lg) 0 var(--space-sm); }
+.article p, .article li { color: var(--color-text); line-height: 1.75; }
+.article p { margin-bottom: var(--space-md); }
+.article ul { list-style: disc; padding-left: 1.25rem; margin-bottom: var(--space-md); }
+.article li { margin-bottom: 0.5rem; }
+.article a:not(.btn), .blog-list__item a { color: var(--color-primary); text-decoration: underline; text-underline-offset: 2px; }
+.article table { width: 100%; border-collapse: collapse; margin-bottom: var(--space-md); font-size: 0.95rem; }
+.article th, .article td { text-align: left; vertical-align: top; padding: 0.65rem 0.75rem 0.65rem 0; border-bottom: 1px solid var(--color-border); }
+.article .article__note { font-size: var(--fs-small); color: var(--color-text-light); margin-top: var(--space-lg); }
+.blog-list { max-width: 720px; margin: 0 auto; }
+.blog-list__item { margin-top: var(--space-lg); }
+.blog-list__item h2 { font-family: var(--font-heading); font-size: var(--fs-h3); font-weight: 600; line-height: 1.35; margin-bottom: 0.35rem; }
+.blog-list__item p { color: var(--color-text-light); line-height: 1.7; }
